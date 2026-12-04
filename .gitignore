@@ -1,0 +1,18 @@
+# Ignora tudo por padrao na pasta 00_CATALOGO_MASTER_OURO
+*
+
+# Libera o proprio .gitignore
+!.gitignore
+
+# Libera apenas as 3 pastas desejadas e o conteudo delas
+!02_PADRONIZADAS_800x800/
+!02_PADRONIZADAS_800x800/**
+!03_PADRONIZADAS_1200x1200/
+!03_PADRONIZADAS_1200x1200/**
+!04_CPLUS4_ATE_150KB/
+!04_CPLUS4_ATE_150KB/**
+
+# Ignora arquivos ocultos do Windows/Mac mesmo dentro das pastas liberadas
+Thumbs.db
+desktop.ini
+.DS_Store
